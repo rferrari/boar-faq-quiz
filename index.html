@@ -197,10 +197,10 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:20}
   </div>
 
   <script>
-  // ?embed=1: inside a page that already has the FAQ and the site (boarapp.com/faq/), the intro drops its own links to both
+  // ?embed=1: inside a page that already has the FAQ and the site (boarapp.com/faq/), the quiz drops its own links to both, and the credit (the page credits @AAmandita_ under the frame)
   if (new URLSearchParams(location.search).has("embed")) document.documentElement.classList.add("embed");
 </script>
-<style>.embed #prep, .embed #siteIntro { display: none; }</style>
+<style>.embed #prep, .embed #siteIntro, .embed .credit { display: none; }</style>
   <section class="screen center on" id="intro">
     <img class="mascot idle" src="mascot.png" alt="" id="introMascot">
     <h1 id="title">Quiz <span>BOAR</span></h1>
